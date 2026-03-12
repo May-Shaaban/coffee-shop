@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Task</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="./img/logo.png" alt="Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome To Our Coffee Shop</h1>
+            <p class="glow-text">Enjoy Your Coffee</p>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <h2 class="about-title">About Us</h2>
+        <div class="about-image">
+            <img src="./img/about.jpg" alt="Our Team">
+        </div>
+        <div class="about-content">
+            <h3>Who are we ?</h3>
+            <p>
+                We are a cozy coffee shop dedicated to creating a 
+                warm and welcoming space for coffee lovers. Our 
+                passion is serving high-quality coffee made from 
+                carefully selected beans, brewed with care and 
+                attention to detail. Whether you're here to relax, work, 
+                or meet friends, we aim to make every visit 
+                comfortable, memorable, and full of great taste.
+            </p>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <h2 class="menu-title">Our menu</h2>
+        
+        <div class="menu-items">
+            <div class="menu-category">
+                <input type="radio" name="menu-select" id="hot" class="menu-trigger">
+                <label for="hot">
+                    <h3>Hot drinks</h3>
+                    <div class="category-image">
+                        <img src="./img/hotDrink.jpg" alt="Hot drinks">
+                    </div>
+                </label>
+            </div>
+            
+            <div class="menu-category">
+                <input type="radio" name="menu-select" id="cold" class="menu-trigger">
+                <label for="cold">
+                    <h3>Cold drinks</h3>
+                    <div class="category-image">
+                        <img src="./img/coldDrink.jpg" alt="Cold drinks">
+                    </div>
+                </label>
+            </div>
+            
+            <div class="menu-category">
+                <input type="radio" name="menu-select" id="desserts" class="menu-trigger">
+                <label for="desserts">
+                    <h3>Desserts</h3>
+                    <div class="category-image">
+                        <img src="./img/dessert.jpg" alt="Desserts">
+                    </div>
+                </label>
+            </div>
+            
+            <div class="menu-category">
+                <input type="radio" name="menu-select" id="bakery" class="menu-trigger">
+                <label for="bakery">
+                    <h3>Bakery</h3>
+                    <div class="category-image">
+                        <img src="./img/bakery.jpg" alt="Bakery">
+                    </div>
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section" id="services">
+        <h2 class="services-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-mug-saucer service-icon"></i>
+                <h3>Premium Coffee</h3>
+                <p>High-quality coffee brewed fresh every day for our customers.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-bread-slice service-icon"></i>
+                <h3>Fresh Snacks</h3>
+                <p>Delicious bakery items and snacks to pair perfectly with your coffee.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-truck service-icon"></i>
+                <h3>Fast Delivery</h3>
+                <p>Order online and get your coffee and snacks delivered to your door.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-wifi service-icon"></i>
+                <h3>Free Wifi</h3>
+                <p>Stay connected with our high-speed Wi-Fi while you enjoy your coffee.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2 class="contact-title">Contact us</h2>
+        
+        <div class="contact-container">
+            <form class="contact-form">
+                <div class="input-group">
+                    <label>user name :</label>
+                    <input type="text" placeholder="ex: Donia gamal">
+                </div>
+                
+                <div class="input-group">
+                    <label>user mail :</label>
+                    <input type="email" placeholder="ex: Donia gamal@gmail.com">
+                </div>
+                
+                <div class="input-group">
+                    <label>user address :</label>
+                    <input type="text" placeholder="ex: cairo">
+                </div>
+                
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+    
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.1234567890!2d31.4!3d30.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAwJzAwLjAiTiAzMcKwMjQnMDAuMCJF!5e0!3m2!1sen!2seg!4v1234567890" 
+                    width="100%" 
+                    height="350" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 IEEE Front-End Track. by Donia Gamal.</p>
+    </footer>
+
+</body>
+</html>
